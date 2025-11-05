@@ -1,0 +1,91 @@
+/* Figma Styles of your File */
+:root {
+  /* Colors */
+  --quspaceqummitio-alabaster: #f9fafb;
+  --quspaceqummitio-athens-gray: #f9fafb;
+  --quspaceqummitio-athens-gray: #e5e7eb;
+  --quspaceqummitio-athens-gray: #f3f4f6;
+  --quspaceqummitio-bay-of-many: #233876;
+  --quspaceqummitio-black: #000000;
+  --quspaceqummitio-blue: #0431fa;
+  --quspaceqummitio-cerulean-blue-12: rgba(36, 99, 180, 0.12);
+  --quspaceqummitio-cod-gray: #080808;
+  --quspaceqummitio-deep-sapphire: #0b216f;
+  --quspaceqummitio-denim: #1a56db;
+  --quspaceqummitio-ebony: #111827;
+  --quspaceqummitio-fun-blue: #1e429f;
+  --quspaceqummitio-iron: #e4e4e7;
+  --quspaceqummitio-ironstone: #794938;
+  --quspaceqummitio-jacksons-purple: #1e3a8a;
+  --quspaceqummitio-jelly-bean: #237893;
+  --quspaceqummitio-mischka: #d1d5db;
+  --quspaceqummitio-river-bed: #4b5563;
+  --quspaceqummitio-salem: #098658;
+  --quspaceqummitio-tamarillo: #a31515;
+  --quspaceqummitio-white: #ffffff;
+  --quspaceqummitio-white-02: rgba(255, 255, 255, 0);
+  --quspaceqummitio-white-white: linear-gradient(to left, #ffffff, #ffffff),
+    linear-gradient(to left, #ffffff, #ffffff);
+  --quspaceqummitio-wild-sand: #f3f4f6;
+  --quspaceqummitio-woodsmoke: #09090b;
+
+  /* Fonts */
+  --quspaceqummitio-semantic-button-font-family: DmSans-9PtRegular, sans-serif;
+  --quspaceqummitio-semantic-button-font-size: 14px;
+  --quspaceqummitio-semantic-button-line-height: 20px;
+  --quspaceqummitio-semantic-button-font-weight: 400;
+  --quspaceqummitio-semantic-button-font-style: normal;
+  --quspaceqummitio-semantic-button-font-family: DmSans-Medium, sans-serif;
+  --quspaceqummitio-semantic-button-font-size: 14px;
+  --quspaceqummitio-semantic-button-line-height: 20px;
+  --quspaceqummitio-semantic-button-font-weight: 500;
+  --quspaceqummitio-semantic-button-font-style: normal;
+  --quspaceqummitio-semantic-heading-4-font-family: DmSans-Medium, sans-serif;
+  --quspaceqummitio-semantic-heading-4-font-size: 14px;
+  --quspaceqummitio-semantic-heading-4-line-height: 20px;
+  --quspaceqummitio-semantic-heading-4-font-weight: 500;
+  --quspaceqummitio-semantic-heading-4-font-style: normal;
+  --quspaceqummitio-semantic-button-font-family: Inter-Medium, sans-serif;
+  --quspaceqummitio-semantic-button-font-size: 13px;
+  --quspaceqummitio-semantic-button-line-height: 20.43px;
+  --quspaceqummitio-semantic-button-font-weight: 500;
+  --quspaceqummitio-semantic-button-font-style: normal;
+  --quspaceqummitio-courier-new-regular-font-family: CourierNew-Regular,
+    sans-serif;
+  --quspaceqummitio-courier-new-regular-font-size: 14px;
+  --quspaceqummitio-courier-new-regular-line-height: 19px;
+  --quspaceqummitio-courier-new-regular-font-weight: 400;
+  --quspaceqummitio-courier-new-regular-font-style: normal;
+  --quspaceqummitio-dm-sans-medium-font-family: DmSans-Medium, sans-serif;
+  --quspaceqummitio-dm-sans-medium-font-size: 15px;
+  --quspaceqummitio-dm-sans-medium-line-height: 22px;
+  --quspaceqummitio-dm-sans-medium-font-weight: 500;
+  --quspaceqummitio-dm-sans-medium-font-style: normal;
+  --quspaceqummitio-dm-sans-medium-font-family: DmSans-Medium, sans-serif;
+  --quspaceqummitio-dm-sans-medium-font-size: 16px;
+  --quspaceqummitio-dm-sans-medium-line-height: 24px;
+  --quspaceqummitio-dm-sans-medium-font-weight: 500;
+  --quspaceqummitio-dm-sans-medium-font-style: normal;
+
+  /* Effects */
+}
+/* Figma Color Variables of your File */
+[data-quspaceqummitio-mode="mode-1"] {
+  /* mode-1 */
+  --color-white-solid: #ffffff;
+  --color-grey-90: #e4e4e7;
+  --color-grey-98: #f9fafb;
+  --color-azure-34: #4b5563;
+  --color-grey-91: #e5e7eb;
+  --color-grey-96: #f3f4f6;
+  --color-azure-37: #1e429f;
+  --color-black-solid: #000000;
+  --color-azure-30: #233876;
+  --color-azure-33: #1e3a8a;
+  --color-white-02: rgba(255, 255, 255, 0);
+  --color-azure-42-12: rgba(36, 99, 180, 0.12);
+  --color-blue-4: #09090b;
+  --color-azure-84: #d1d5db;
+  --color-azure-11: #111827;
+  --color-azure-48: #1a56db;
+}

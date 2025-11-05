@@ -1,0 +1,60 @@
+.group-1000002203,
+.group-1000002203 * {
+  box-sizing: border-box;
+}
+.group-1000002203 {
+  width: 36.96px;
+  height: 34.97px;
+  position: relative;
+}
+.group-1000002201 {
+  width: 36.96px;
+  height: 34.97px;
+  position: static;
+}
+.physical-qubit {
+  width: 36.96px;
+  height: 34.97px;
+  position: static;
+}
+.rectangle-4572 {
+  background: #2248b5;
+  width: 42.05px;
+  height: 7.99px;
+  position: absolute;
+  left: 5.41px;
+  top: 0.99px;
+  transform-origin: 0 0;
+  transform: rotate(42.065deg) scale(1.011, 0.989);
+}
+.rectangle-4573 {
+  background: #2248b5;
+  width: 42px;
+  height: 8px;
+  position: absolute;
+  left: calc(50% - 17.47px);
+  top: calc(50% - -11.89px);
+  transform-origin: 0 0;
+  transform: rotate(-45deg) scale(1.011, 0.989);
+}
+.ellipse-54 {
+  background: #b5caf4;
+  border-radius: 50%;
+  width: 26.28px;
+  height: 25.72px;
+  position: absolute;
+  left: 5.3px;
+  top: 5.63px;
+}
+.ellipse-55 {
+  background: rgba(217, 217, 217, 0);
+  border-radius: 50%;
+  border-style: solid;
+  border-color: #3256b6;
+  border-width: 1.5px;
+  width: 28.3px;
+  height: 27.7px;
+  position: absolute;
+  left: 4.28px;
+  top: 4.64px;
+}
